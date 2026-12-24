@@ -14,7 +14,7 @@ timezone: Asia/Shanghai
 # URL
 ## 用户站点仓库 dongliwuyanzu.github.io 对应的线上地址
 url: https://dongliwuyanzu.github.io
-permalink: :year/:month/:day/:title/
+permalink: /post/:title.html
 permalink_defaults:
 pretty_urls:
   trailing_index: true # Set to false to remove trailing 'index.html' from permalinks
@@ -29,6 +29,7 @@ category_dir: categories
 code_dir: downloads/code
 i18n_dir: :lang
 skip_render:
+  - '2026/12/24/hello-world/index.html'
 
 # Writing
 new_post_name: :title.md # File name of new posts
@@ -45,12 +46,14 @@ relative_link: false
 future: true
 syntax_highlighter: highlight.js
 highlight:
+  enable: false
   line_number: true
   auto_detect: false
   tab_replace: ''
   wrap: true
   hljs: false
 prismjs:
+  enable: false
   preprocess: true
   line_number: true
   tab_replace: ''
@@ -96,7 +99,7 @@ ignore:
 # Extensions
 ## Plugins: https://hexo.io/plugins/
 ## Themes: https://hexo.io/themes/
-theme: butterfly
+theme: aurora
 
 # SEO & 无服务器功能插件
 sitemap:

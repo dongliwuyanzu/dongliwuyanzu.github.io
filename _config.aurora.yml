@@ -1,0 +1,111 @@
+#! Aurora Theme for Hexo — 站点定制配置
+#! Docs: https://aurora.tridiamond.tech/cn/
+
+site:
+  subtitle: 教学实践 · 项目复盘 · 工具折腾
+  author: 尚志强
+  nick: 尚老师
+  description: 南昌理工学院计算机信息工程学院教师。<br />不写论文，只记教学实践、项目复盘与工具折腾。
+  link: '/'
+  language: cn
+  multi_language: false
+  logo: /images/avatar.svg
+  avatar: /images/avatar.svg
+  started_date: 2026-12-24
+  pathSlug: 'slug'
+
+authors:
+  blog-author:
+    name: 尚志强
+    slug: blog-author
+    avatar: /images/avatar.svg
+    link: https://github.com/dongliwuyanzu
+    description: 计算机信息工程学院教师 · 教学与工程实践记录
+    socials:
+      github: https://github.com/dongliwuyanzu
+
+menu:
+  About: true
+  Tags: true
+  Archives: true
+  Friends: false
+
+theme:
+  dark_mode: false
+  profile_shape: diamond
+  feature: true
+  gradient:
+    color_1: '#17436f'
+    color_2: '#2a7fb8'
+    color_3: '#6ee7d8'
+  header_gradient_css: 'linear-gradient(130deg, #17436f, #2a7fb8 41.07%, #6ee7d8 76.05%)'
+
+socials:
+  customs: []
+
+site_meta:
+  cdn: cn
+  description: 南昌理工学院计算机信息工程学院教师个人博客，记录教学实践、网络工程实验、项目开发与工具折腾，不写学术论文。
+  keywords: 计算机信息工程学院, 教学实践, 计算机网络, Wireshark, SDN, Hexo, 项目复盘
+  author: 尚志强
+
+#! 插件开关（Aurora 前端读取 themeConfig.plugins）
+plugins:
+  gitalk:
+    enable: false
+  valine:
+    enable: false
+  twikoo:
+    enable: false
+  waline:
+    enable: false
+  busuanzi:
+    enable: false
+  copy_protection:
+    enable: false
+  aurora_bot:
+    enable: true
+    locale: cn
+    bot_type: dia
+    tips:
+      welcome:
+        - 你好，我是 <span>Dia</span>，欢迎来到尚老师的记录本～
+        - 欢迎回来，教学实践和项目复盘都在这里。
+      messages:
+        - 抓包、写代码、备课，累了就歇一会儿。
+        - 本站不写论文，只记能复现的东西。
+        - 固定每周三 20:00、周六 10:00 更新。
+        - 想找文章？右上角搜索直接输关键词。
+
+#! 保持与官方文档模板一致（injector 读取顶层插件键）
+gitalk:
+  enable: false
+valine:
+  enable: false
+twikoo:
+  enable: false
+waline:
+  enable: false
+busuanzi:
+  enable: false
+copy_protection:
+  enable: false
+aurora_bot:
+  enable: true
+  locale: cn
+  bot_type: dia
+  tips:
+    - 欢迎来到尚老师的记录本，教学与工程实践都在这里。
+    - 抓包、写代码、备课，累了就歇一会儿。
+    - 本站不写论文，只记能复现的东西。
+    - 固定每周三 20:00、周六 10:00 更新。
+
+injects:
+  scripts: []
+  css: []
+
+footer_links: []
+
+shiki:
+  enable: true
+  backgroundColor: '#f7f9fc'
