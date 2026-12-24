@@ -7,7 +7,7 @@ site:
   nick: 尚老师
   description: 南昌理工学院计算机信息工程学院教师。<br />不写论文，只记教学实践、项目复盘与工具折腾。
   link: '/'
-  language: cn
+  language: zh-CN
   multi_language: false
   logo: /images/avatar.svg
   avatar: /images/avatar.svg
@@ -64,9 +64,7 @@ plugins:
   copy_protection:
     enable: false
   aurora_bot:
-    enable: true
-    locale: cn
-    bot_type: dia
+    enable: false   # 已换为二次元 Live2D 看板娘（见 injects.scripts）
     tips:
       welcome:
         - 你好，我是 <span>Dia</span>，欢迎来到尚老师的记录本～
@@ -91,9 +89,7 @@ busuanzi:
 copy_protection:
   enable: false
 aurora_bot:
-  enable: true
-  locale: cn
-  bot_type: dia
+  enable: false
   tips:
     - 欢迎来到尚老师的记录本，教学与工程实践都在这里。
     - 抓包、写代码、备课，累了就歇一会儿。
@@ -101,7 +97,9 @@ aurora_bot:
     - 固定每周三 20:00、周六 10:00 更新。
 
 injects:
-  scripts: []
+  scripts:
+    - '<script src="/live2d/l2d-widget.min.js"></script>'
+    - '<script src="/live2d/init.js"></script>'
   css: []
 
 footer_links: []
