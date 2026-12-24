@@ -29,19 +29,19 @@
 
     <text x="32" y="96" fill="#6ee7d8" font-family="Consolas, monospace" font-size="18">$ hexo clean &amp;&amp; hexo generate</text>
     <text x="32" y="132" fill="#9ec5e8" font-family="Consolas, monospace" font-size="16">INFO  Generated: index.html</text>
-    <text x="32" y="162" fill="#9ec5e8" font-family="Consolas, monospace" font-size="16">INFO  Generated: 2026/12/24/hello-world/index.html</text>
-    <text x="32" y="192" fill="#4ade80" font-family="Consolas, monospace" font-size="16">INFO  2 files generated in 0.12 s</text>
+    <text x="32" y="162" fill="#9ec5e8" font-family="Consolas, monospace" font-size="16">INFO  Generated: 2026/12/25/deploy-hexo-github-pages/index.html</text>
+    <text x="32" y="192" fill="#4ade80" font-family="Consolas, monospace" font-size="16">INFO  34 files generated in 1.09 s</text>
     <text x="32" y="242" fill="#ffffff" font-family="Consolas, monospace" font-size="22">$ curl -w "TTFB %{time_starttransfer}s" ...</text>
     <text x="32" y="272" fill="#6ee7d8" font-family="Consolas, monospace" font-size="16">TTFB 0.041s   total 0.052s</text>
     <rect x="32" y="316" width="576" height="96" rx="10" fill="#123257" fill-opacity="0.7"/>
-    <text x="54" y="354" fill="#ffffff" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="20" font-weight="600">把做过的实验和踩过的坑，一条条写下来。</text>
-    <text x="54" y="388" fill="#9ec5e8" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="16">计网笔记 · 项目复盘 · 工具折腾</text>
+    <text x="54" y="354" fill="#ffffff" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="20" font-weight="600">把课堂实践、做过的项目和踩过的坑，一条条写下来。</text>
+    <text x="54" y="388" fill="#9ec5e8" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="16">教学实践 · 项目复盘 · 工具折腾</text>
   </g>
 
   <g transform="translate(790, 190)">
     <rect x="0" y="0" width="14" height="340" rx="7" fill="url(#accent)"/>
     <text x="44" y="76" fill="#ffffff" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="52" font-weight="700">尚老师的记录本</text>
-    <text x="44" y="132" fill="#a9d2f5" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="24">计算机网络技术专业 · 个人博客</text>
+    <text x="44" y="132" fill="#a9d2f5" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="24">计算机信息工程学院 · 教师个人博客</text>
     <line x1="44" y1="168" x2="360" y2="168" stroke="#ffffff" stroke-opacity="0.18"/>
     <text x="44" y="214" fill="#dbeafe" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="20">Wireshark 抓包 / SDN 流表</text>
     <text x="44" y="252" fill="#dbeafe" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="20">小程序 / Three.js / 成绩管理表</text>

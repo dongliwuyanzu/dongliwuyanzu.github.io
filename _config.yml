@@ -4,9 +4,9 @@
 
 # Site
 title: 尚老师的记录本
-subtitle: 计网笔记 · 项目复盘 · 工具折腾
-description: 南昌理工学院计算机网络技术专业学生的个人博客，记录 TCP/Wireshark/SDN 实验、项目踩坑与工具折腾。
-keywords: 计算机网络, Wireshark, SDN, Hexo, 项目复盘, 学习笔记
+subtitle: 教学实践 · 项目复盘 · 工具折腾
+description: 南昌理工学院计算机信息工程学院教师个人博客，记录教学实践、网络工程实验、项目开发与工具折腾，不写学术论文。
+keywords: 计算机信息工程学院, 教学实践, 计算机网络, Wireshark, SDN, Hexo, 项目复盘
 author: 尚志强
 language: zh-CN
 timezone: Asia/Shanghai

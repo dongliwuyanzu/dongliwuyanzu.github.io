@@ -43,7 +43,7 @@ npm install hexo-theme-butterfly hexo-renderer-pug hexo-renderer-stylus
 
 ```yaml
 title: 尚老师的记录本
-subtitle: 计网笔记 · 项目复盘 · 工具折腾
+subtitle: 教学实践 · 项目复盘 · 工具折腾
 language: zh-CN
 timezone: Asia/Shanghai
 url: https://dongliwuyanzu.github.io    # 本地预览时可用 http://localhost:4000
