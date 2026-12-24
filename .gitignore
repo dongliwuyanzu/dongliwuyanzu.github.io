@@ -1,0 +1,12 @@
+# 依赖与构建产物（由 GitHub Actions 现场安装与生成）
+node_modules/
+public/
+.deploy_git/
+db.json
+
+# 本地日志与系统文件
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
